@@ -1,0 +1,50 @@
+# Build output
+build/
+src/output/
+
+# Compiled binaries & object files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.a
+*.lib
+*.so
+*.dylib
+
+# Debug symbols (macOS / GCC / Clang)
+*.dSYM/
+*.pdb
+*.ilk
+
+# Python cache (for scripts/)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# Logs & temporary files
+*.log
+*.tmp
